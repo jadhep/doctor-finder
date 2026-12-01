@@ -15,6 +15,7 @@ import { BroadcastPanel } from "@/components/BroadcastPanel";
 import { AccountGate } from "@/components/AccountGate";
 
 export const Route = createFileRoute("/")({
+  ssr: false,
   head: () => ({
     meta: [
       { title: "Pencari Kontak Praktek Dokter — Google Maps" },
