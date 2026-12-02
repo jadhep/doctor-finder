@@ -2,4 +2,5 @@
 - [x] Add email sign-in and self-registration with pending/rejected/approved account screens.
 - [x] Add admin-only approval controls and protect the search service on the server.
 - [x] Run access-rule tests and verify the latest preview build diagnostics.
+- [ ] Restore the published app's access to its Lovable Cloud configuration and verify public access.
 - [ ] Exercise the complete approval flow with a signed-in app session (not available in this test session).
